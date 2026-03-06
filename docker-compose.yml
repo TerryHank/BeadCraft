@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  beadcraft:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - NODE_ENV=production
+      - PORT=8000
+    volumes:
+      - ./logs:/app/logs
